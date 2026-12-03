@@ -1,0 +1,16 @@
+#include <stdio.h>
+int main() {
+int n, num, digit, sum = 0;
+printf("Enter a number: ");
+scanf("%d", &n);
+num = n;
+for (; num > 0; num = num / 10) {
+        digit = num % 10;
+        sum = sum + digit * digit * digit;
+    }
+if (sum == n)
+ printf("Armstrong number");
+ else
+  printf("Not an Armstrong number");
+return 0;
+}
